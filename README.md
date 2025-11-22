@@ -16,6 +16,33 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+
+
+This project contains a simple but effective role-based login system built using Next.js, where users can log in either as a Manager or Storekeeper based on predefined credentials.
+
+Depending on the role and checkbox selection, users are redirected to different pages:
+
+Manager → Dashboard (/dashboard)
+
+Storekeeper → Products Page (/products)
+
+
+| Field        | Value                 |
+| ------------ | --------------------- |
+| **Email**    | `manager11@gmail.com` |
+| **Password** | `manager@1122`        |
+
+ Important:
+For storekeeper login, the checkbox must remain unchecked.
+
+
+| Field        | Value                   |
+| ------------ | ----------------------- |
+| **Email**    | `storekeeper@gmail.com` |
+| **Password** | `store@1122`            |
+
+
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
