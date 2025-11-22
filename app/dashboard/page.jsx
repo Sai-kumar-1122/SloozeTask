@@ -10,10 +10,17 @@ export default function DashboardPage({ Component }) {
     setRole(getRole());
   }, []);
 
- 
   if (role !== "manager") {
     return (
-      <h1 style={{ color: "red", textAlign: "center", marginTop: "40px" }}>
+      <h1
+        style={{
+          color: "red",
+          textAlign: "center",
+          marginTop: "40px",
+          fontSize: "28px",
+          fontWeight: "bold",
+        }}
+      >
         Access Denied! Managers Only
       </h1>
     );
@@ -25,20 +32,34 @@ export default function DashboardPage({ Component }) {
         display: "flex",
         minHeight: "100vh",
         background: "#f3f4f6",
+        justifyContent: "center",
+        alignItems: "center", // Center vertically
       }}
     >
       <div
         style={{
-          flex: 1,
-          padding: "20px",
-          marginLeft: "30px",
-          marginTop: "50px",
+          flex: 0.8,
+          padding: "40px",
           background: "white",
-          borderRadius: "12px",
-          boxShadow: "0 4px 12px rgba(0,0,0,0.1)",
+          borderRadius: "16px",
+          boxShadow: "0 8px 20px rgba(0,0,0,0.15)",
+          textAlign: "center", // Center text horizontally
         }}
       >
-        {Component ? <Component /> : <h2></h2>}
+        {Component ? (
+          <Component />
+        ) : (
+          <h2
+            style={{
+              fontSize: "32px",
+              fontWeight: "700",
+              color: "#1f2937", // nice dark gray
+              letterSpacing: "1px",
+            }}
+          >
+            Welcome to Dashboard
+          </h2>
+        )}
       </div>
     </div>
   );

@@ -27,11 +27,11 @@ export default function EditProduct() {
 
     // Your requested code added here ↓↓↓
     fetch(`https://dummyjson.com/products/${id}`, {
-      method: "PUT", // you can use PATCH also
+      method: "PUT", 
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        title: product.title, // updating title
-        price: product.price, // updating price also
+        title: product.title, 
+        price: product.price, 
       }),
     })
       .then((res) => res.json())
